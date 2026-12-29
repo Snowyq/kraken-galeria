@@ -220,3 +220,8 @@ S.push(["121959_72152.jpg","12:19","Ekipa zjeżdża po linie do ruin: kosz, lamp
 S.push(["121959_72161.jpg","12:19","Ekipa przeszukuje piętro, światło lampy chodzi za ścianami"])
 S.push(["122819_88344.jpg","12:28","Harpun na dachu: lina wbita w wieżowiec, ekipa rusza koszem"])
 S.push(["122819_88353.jpg","12:28","Wieżyczka z harpunem, obsługa i kosz gotowy do drogi"])
+S.push(["124324_19460.jpg","12:43","Ciekawe miejsce w Bieli: wrak sterowca na dachu. Każda wieża ma teraz jedną płachtę ze znakiem tam, gdzie jest łup"])
+S.push(["124324_19469.jpg","12:43","Ciekawe miejsce w Mroku: pociąg zwisający z wiaduktu"])
+S.push(["124324_19485.jpg","12:43","Ciekawe miejsce w Smogu: kolejka, która nie dojechała"])
+S.push(["125351_39547.jpg","12:53","Strach w oknie. Budzi go światło i hałas ekipy"])
+S.push(["125351_39556.jpg","12:53","Strach wspina się po linie do miasta. Można zgasić lampy albo uciąć linę"])
