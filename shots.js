@@ -225,3 +225,8 @@ S.push(["124324_19469.jpg","12:43","Ciekawe miejsce w Mroku: pociąg zwisający 
 S.push(["124324_19485.jpg","12:43","Ciekawe miejsce w Smogu: kolejka, która nie dojechała"])
 S.push(["125351_39547.jpg","12:53","Strach w oknie. Budzi go światło i hałas ekipy"])
 S.push(["125351_39556.jpg","12:53","Strach wspina się po linie do miasta. Można zgasić lampy albo uciąć linę"])
+S.push(["125825_47202.jpg","12:58","Platforma na linie: buduje się na niej tak samo swobodnie jak w mieście, a przy kursorze widać wagę i przechył"])
+S.push(["125938_48549.jpg","12:59","Sześć nowych miejsc do odkrycia: dźwig z domkiem, ogród pod szkłem, szpital na lądowisku, obóz na kładce, zegar i elektrownia"])
+S.push(["130255_51926.jpg","13:02","Sucha błyskawica w smogu: na pół sekundy widać czarne sylwetki wież. W powietrzu wiruje popiół"])
+S.push(["130539_56722.jpg","13:05","Prototyp platformy: żółw zostaje nad chmurami, a na dół zjeżdża platforma na linie. Harpun strzela do wieży i ekipa jedzie po łup"])
+S.push(["131233_71236.jpg","13:12","Drugi prototyp: żółw zostaje w górze, a na dół zlatuje się statkiem z balonem. Reflektor idzie za myszą, harpun strzela w płachtę z łupem"])
