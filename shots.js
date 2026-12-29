@@ -201,3 +201,7 @@ S.push(["095249_35536.jpg","09:52","Budowanie w samym środku miasta: F otwiera 
 S.push(["095249_35544.jpg","09:52","Rentgen i zaglądanie naraz: kolory mówią, co jest w izbach, a na wybranym piętrze widać podłogi. Mapy są na pasku po prawej"])
 S.push(["095249_35559.jpg","09:52","Rentgen miasta o zmierzchu: latarnia i trakty zostają, domy są z cienkiego papieru"])
 S.push(["095633_38858.jpg","09:56","Mapa ciężaru: kolor mówi, ile dźwiga izba, a kropka na tarczy, dokąd przechyla się żółw"])
+S.push(["102036_59393.jpg","10:20","Pomysł na początek gry: mały żółw i jeden krzywy dom"])
+S.push(["102036_59401.jpg","10:20","Ten sam żółw później: urósł i mieści czterdzieści pięć izb"])
+S.push(["102036_59416.jpg","10:20","Pomysł: przeprawa przez burzę do następnej krainy"])
+S.push(["102036_59429.jpg","10:20","Pomysł, szkic: wypatrywanie wysp przez lunetę"])
