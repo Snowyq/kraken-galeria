@@ -197,3 +197,7 @@ S.push(["083954_84468.jpg","08:39","Kino (K) wybiera teraz tylko ludzi, których
 S.push(["084504_87738.jpg","08:45","Kino: żółw przepływa tuż obok kamery"])
 S.push(["093628_20994.jpg","09:36","Nowość, pierwsza próba: tryb mapy jako prześwietlenie. Domy są z cienkiego papieru, kolor mówi, co jest w izbie, a pod spodem widać ulice i ludzi"])
 S.push(["093819_22468.jpg","09:38","Mapa wody jako prześwietlenie: niebieskie to cysterny, kropki i kreski to rury, a czerwony dom jest suchy"])
+S.push(["095249_35536.jpg","09:52","Budowanie w samym środku miasta: F otwiera dom pod myszą piętro po piętrze, reszta miasta blednie, a nową izbę stawiasz od środka"])
+S.push(["095249_35544.jpg","09:52","Rentgen i zaglądanie naraz: kolory mówią, co jest w izbach, a na wybranym piętrze widać podłogi. Mapy są na pasku po prawej"])
+S.push(["095249_35559.jpg","09:52","Rentgen miasta o zmierzchu: latarnia i trakty zostają, domy są z cienkiego papieru"])
+S.push(["095633_38858.jpg","09:56","Mapa ciężaru: kolor mówi, ile dźwiga izba, a kropka na tarczy, dokąd przechyla się żółw"])
